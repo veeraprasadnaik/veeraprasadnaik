@@ -1,5 +1,7 @@
 <div align="center">
-<img src="./assets/hero-banner.svg" width="100%" alt="Veera Prasad Naik K - National Quantum Mission Project Intern" />
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a15,50:0c2233,100:1a1446&height=240&section=header&text=Veera%20Prasad%20Naik%20K&fontSize=46&fontColor=22d3ee&fontAlignY=36&desc=Quantum%20Communication%20%7C%20QKD%20%7C%20PQC%20%7C%20Quantum%20Photonics&descSize=19&descColor=ffffff&descAlignY=58&animation=twinkling" width="100%" />
+
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Quantum+computers+will+break+today%27s+encryption;I+help+build+what+replaces+it;National+Quantum+Mission+Project+Intern+%40+IITM+Research+Park+%C2%B7+C-DOT;Quantum+Communication+Intern+%40+Samgnya+Technologies;QKD+%7C+Post-Quantum+Cryptography+%7C+Quantum+Photonics" alt="Typing SVG" /></a>
 
 **National Quantum Mission Project Intern @ IITM Research Park · C-DOT | Quantum Communication Intern @ Samgnya Technologies | QKD · Post-Quantum Cryptography · Quantum Photonics**
@@ -12,9 +14,10 @@
 <img src="https://img.shields.io/badge/IITM_Research_Park-C--DOT-8b5cf6?style=flat-square&labelColor=0f2027" />
 <img src="https://img.shields.io/badge/Samgnya_Technologies-Quantum_Communication-0e75b6?style=flat-square&labelColor=0f2027" />
 <img src="https://komarev.com/ghpvc/?username=veeraprasadnaik&label=PROFILE%20VIEWS&color=9333ea&style=flat-square" />
+
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
 
 ## ⚛️ About Me
 Quantum computers will break much of today's public-key encryption. I work on the technologies that keep communication secure in that future.
@@ -30,7 +33,7 @@ I am a **Project Intern on India's National Quantum Mission** at the **IIT Madra
 🎯 **Goal:** help build indigenous, quantum-safe communication infrastructure for India.
 📍 Tirupati, India
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
 
 ## 🇮🇳 National Quantum Mission
 <table>
@@ -50,32 +53,127 @@ Working on quantum-secure communication, covering QKD, post-quantum cryptography
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
 
-## 🔐 Quantum Key Distribution (QKD)
+## 🔐 Quantum Key Distribution (QKD): Alice, Bob and Eve
+
+| 🔦 **Alice** (sender) | 😈 **Eve** (eavesdropper) | 📡 **Bob** (receiver) |
+|---|---|---|
+| Encodes random bits onto single photons using random bases | Tries to intercept, but measuring a quantum state disturbs it | Measures each photon with an SPCM or SNSPD in a random basis |
+
+### 🟢 Secure link: photons flowing from Alice to Bob
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=900&color=22D3EE&center=true&vCenter=true&width=900&height=45&lines=SECURE+LINK+%E2%96%B8+ALICE+%E2%97%89+%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F+%E2%96%B6+%E2%97%89+BOB;BOB+measures+in+random+bases+%E2%96%B8+SPCM+or+SNSPD+clicks;Sifting+%E2%96%B8+QBER+%E2%89%88+2%25+%E2%96%B8+link+is+SECURE+%E2%9C%94;LDPC+%2B+privacy+amplification+%E2%96%B8+SECRET+KEY+%F0%9F%94%91" alt="Secure QKD link" />
+</div>
+
+### 🔴 Eve attacks: she is detected
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=900&color=F87171&center=true&vCenter=true&width=900&height=45&lines=EVE+ATTACK+%E2%96%B8+ALICE+%E2%97%89+%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F+%E2%96%B6+%5B+EVE+%5D+%E2%96%B6+%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F%E2%94%80%E2%94%80%E2%97%8F+%E2%97%89+BOB;Eve+measures+and+resends+%E2%96%B8+photon+states+disturbed;QBER+jumps+to+%E2%89%88+25%25+%E2%96%B8+EVE+DETECTED+%F0%9F%9A%A8;Key+discarded+%E2%96%B8+nothing+insecure+is+ever+used" alt="Eve intercept-resend attack" />
+</div>
+
+```mermaid
+sequenceDiagram
+    autonumber
+    participant A as 🔦 Alice (Sender)
+    participant E as 😈 Eve (Eavesdropper)
+    participant B as 📡 Bob (Receiver)
+    rect rgba(34, 211, 238, 0.12)
+    Note over A,B: Quantum channel
+    A->>B: Single photons (random bits, random bases)
+    B->>B: Measure in random bases (SPCM / SNSPD)
+    end
+    rect rgba(139, 92, 246, 0.12)
+    Note over A,B: Authenticated classical channel
+    B-->>A: Bases used for each photon
+    A-->>B: Which bases matched (sifting)
+    A-->>B: Sample bits for QBER estimation
+    end
+    alt QBER low
+        A->>B: LDPC error correction + privacy amplification
+        Note over A,B: Identical secret key
+    else QBER high
+        Note over E: Intercept-resend disturbs states (about 25% errors)
+        A--xB: Abort and discard the key
+    end
+```
+
+### BB84 in 8 photons
+| # | Alice bit | Alice basis | Photon | Bob basis | Bob result | Kept? |
+|---|:-:|:-:|:-:|:-:|:-:|:-:|
+| 1 | 1 | + | ↕ | + | 1 | ✔ |
+| 2 | 0 | × | ⤢ | + | 0 | ✖ |
+| 3 | 1 | × | ⤡ | × | 1 | ✔ |
+| 4 | 1 | + | ↕ | × | 1 | ✖ |
+| 5 | 0 | + | ↔ | + | 0 | ✔ |
+| 6 | 0 | × | ⤢ | × | 0 | ✔ |
+| 7 | 1 | + | ↕ | × | 0 | ✖ |
+| 8 | 0 | × | ⤢ | + | 1 | ✖ |
+
+**Sifted key: `1 1 0 0`**. Only positions where Alice's and Bob's bases matched are kept.
+
+### Post-processing pipeline
 - **Protocols:** BB84, E91 and decoy-state multi-intensity protocols
 - **Post-processing:** sifting, QBER estimation, LDPC error correction and Toeplitz-based privacy amplification
 - **Network subsystems:** time-tagging for single-photon counting modules (SPCMs), clock alignment and synchronization across optical links
 
-<img src="./assets/qkd-pipeline.svg" width="100%" alt="Animated QKD pipeline" />
+```mermaid
+flowchart LR
+    subgraph QL["⚛️ Quantum Layer"]
+        A["🔦 Alice: Photon Source"] --> C["Quantum Channel"]
+        E["😈 Eve"] -.->|"intercept"| C
+        C --> D["📡 Bob: SPCM / SNSPD"]
+    end
+    D --> T["Time-Tagging"]
+    subgraph CL["💻 Classical Post-Processing"]
+        T --> S["Sifting"] --> Q["QBER Estimation"] --> L["LDPC Error Correction"] --> H["Privacy Amplification (Toeplitz)"]
+    end
+    H --> K["🔑 Secret Key"]
+    style A fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style C fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style D fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style E fill:#0f2027,stroke:#ef4444,color:#ffffff
+    style T fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style S fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style Q fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style L fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style H fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style K fill:#0e75b6,stroke:#22d3ee,color:#ffffff
+```
 
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+
+## 🔬 Quantum Photonics
 <div align="center">
-<img src="./Gemini_Generated_Image_ixeivixeivixeivi.png" width="90%" />
-<br/><sub>Conceptual QKD system setup (AI-generated illustration): Alice Tx, Bob Rx, FPGA key generation and SNSPD detection</sub>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=3500&pause=900&color=A78BFA&center=true&vCenter=true&width=900&height=45&lines=Laser+%E2%96%B8+Attenuator+%E2%96%B8+Intensity+Modulator+%E2%96%B8+Encoder;Weak+coherent+pulses+%E2%96%B8+decoy+states+%E2%96%B8+fiber+or+free+space;SNSPD+or+SPCM+%E2%96%B8+Time-Tagger+%E2%96%B8+Clock+Synchronization" alt="Quantum photonics chain" />
 </div>
 
-<img src="./assets/divider.svg" width="100%" />
+- **Single-photon detection:** SPCMs and SNSPDs for photon counting
+- **Timing:** low-jitter time-tagging and clock alignment across optical links
+- **Quantum networks:** photonic links as the physical layer for secure key distribution
+
+```mermaid
+flowchart LR
+    L["Laser"] --> AT["Attenuator"] --> M["Intensity Modulator (decoy)"] --> PE["Polarization / Phase Encoder"] --> F["Fiber / Free Space"] --> D["SNSPD / SPCM"] --> TT["Time-Tagger"]
+    style L fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style AT fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style M fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style PE fill:#0f2027,stroke:#8b5cf6,color:#ffffff
+    style F fill:#0f2027,stroke:#22d3ee,color:#ffffff
+    style D fill:#0e75b6,stroke:#22d3ee,color:#ffffff
+    style TT fill:#0e75b6,stroke:#22d3ee,color:#ffffff
+```
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
 
 ## 🛡️ Post-Quantum Cryptography (PQC)
 - **Standardized schemes:** ML-KEM (Kyber) for key encapsulation and ML-DSA (Dilithium) for digital signatures
 - **Core operations:** lattice-based arithmetic, NTT multiplication, Barrett and Montgomery reduction
-- **Why it matters:** PQC protects data in transit today, while QKD adds physics-based key exchange on top
 
 ```mermaid
 flowchart LR
-    Q["Quantum Threat"] --> P["PQC: ML-KEM + ML-DSA"]
+    Q["⚠️ Quantum Threat"] --> P["PQC: ML-KEM + ML-DSA"]
     Q --> K["QKD: Physics-based Keys"]
-    P --> S["Layered Quantum-Safe Security"]
+    P --> S["🛡️ Layered Quantum-Safe Security"]
     K --> S
     style Q fill:#0f2027,stroke:#ef4444,color:#ffffff
     style P fill:#0f2027,stroke:#22d3ee,color:#ffffff
@@ -83,33 +181,13 @@ flowchart LR
     style S fill:#0e75b6,stroke:#22d3ee,color:#ffffff
 ```
 
-<img src="./assets/divider.svg" width="100%" />
+| Threat | Defence |
+|---|---|
+| Eavesdropping on the optical link | **QKD** detects it through a rising QBER |
+| Harvest-now, decrypt-later attacks | **PQC** (ML-KEM) protects keys against future quantum computers |
+| Forged messages and authentication | **PQC** (ML-DSA) signatures protect the classical channel |
 
-## 🔬 Quantum Photonics
-- **Single-photon detection:** SPCMs and SNSPDs for photon counting
-- **Timing:** low-jitter time-tagging and clock alignment across optical links
-- **Quantum networks:** photonic links as the physical layer for secure key distribution
-
-<img src="./assets/divider.svg" width="100%" />
-
-## 🧱 Hardware Implementation Work
-### Physical Design: Cadence Innovus
-<table align="center">
-<tr>
-<td align="center" width="50%"><img src="./innovus_1.png" width="100%" /><br/><sub>Floorplan with memory macro placement</sub></td>
-<td align="center" width="50%"><img src="./innovus_2.png" width="100%" /><br/><sub>Floorplan with net connectivity (flight lines) view</sub></td>
-</tr>
-</table>
-
-### RTL Simulation: RAM/ROM Memory System (Vivado)
-<table align="center">
-<tr>
-<td align="center" width="50%"><img src="./RAM_ROM_Simulation_.png" width="100%" /><br/><sub>Simulation waveform: clk, we, sel, addr, din, dout</sub></td>
-<td align="center" width="50%"><img src="./RAM_ROM_TIMING_ANALYSIS_.png" width="100%" /><br/><sub>Timing waveform: write, then read-back across memory select</sub></td>
-</tr>
-</table>
-
-<img src="./assets/divider.svg" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:050a15,50:22d3ee,100:8b5cf6&height=3" width="100%" />
 
 ## 🛠️ Technical Stack
 <div align="center"><img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,github,vscode&theme=dark" /></div>
@@ -124,22 +202,15 @@ flowchart LR
 ![BB84](https://img.shields.io/badge/BB84-22d3ee?style=for-the-badge&labelColor=0f2027)
 ![E91](https://img.shields.io/badge/E91-22d3ee?style=for-the-badge&labelColor=0f2027)
 ![Decoy State](https://img.shields.io/badge/Decoy_State-22d3ee?style=for-the-badge&labelColor=0f2027)
+![LDPC](https://img.shields.io/badge/LDPC-8b5cf6?style=for-the-badge&labelColor=0f2027)
 ![ML-KEM](https://img.shields.io/badge/ML--KEM-8b5cf6?style=for-the-badge&labelColor=0f2027)
 ![ML-DSA](https://img.shields.io/badge/ML--DSA-8b5cf6?style=for-the-badge&labelColor=0f2027)
-![LDPC](https://img.shields.io/badge/LDPC-8b5cf6?style=for-the-badge&labelColor=0f2027)
 
-**Hardware & EDA:**
-![Verilog](https://img.shields.io/badge/Verilog_HDL-1F6FEB?style=for-the-badge)
-![SystemVerilog](https://img.shields.io/badge/SystemVerilog-8250DF?style=for-the-badge)
-![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E34F26?style=for-the-badge&logo=xilinx&logoColor=white)
-![Innovus](https://img.shields.io/badge/Cadence_Innovus-D29922?style=for-the-badge)
+**Quantum Photonics:**
+![SPCM](https://img.shields.io/badge/SPCM-0e75b6?style=for-the-badge&labelColor=0f2027)
+![SNSPD](https://img.shields.io/badge/SNSPD-0e75b6?style=for-the-badge&labelColor=0f2027)
+![Time Tagging](https://img.shields.io/badge/Time_Tagging-0e75b6?style=for-the-badge&labelColor=0f2027)
 
-<img src="./assets/divider.svg" width="100%" />
-
-## 📊 GitHub Stats
 <div align="center">
-<img height="180" src="https://github-readme-stats.vercel.app/api?username=veeraprasadnaik&show_icons=true&theme=tokyonight&hide_border=true" />
-<img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=veeraprasadnaik&layout=compact&theme=tokyonight&hide_border=true" />
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=veeraprasadnaik&theme=tokyonight&hide_border=true" />
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f2027,50:203a43,100:2c5364&height=110&section=footer&text=Securing%20India%27s%20Quantum%20Future&fontSize=22&fontColor=22d3ee&fontAlignY=65&animation=twinkling" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050a15,50:0c2233,100:1a1446&height=120&section=footer&text=Securing%20India%27s%20Quantum%20Future&fontSize=22&fontColor=22d3ee&fontAlignY=65&animation=twinkling" width="100%" />
 </div>
