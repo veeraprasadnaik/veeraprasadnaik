@@ -1,6 +1,6 @@
 <div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:070d1a,50:0f2a3d,100:1b1646&height=250&section=header&text=Veera%20Prasad%20Naik%20K&fontSize=46&fontColor=22d3ee&fontAlignY=36&desc=National%20Quantum%20Mission%20Project%20Intern%20%7C%20IITM%20Research%20Park%20%C2%B7%20C-DOT&descSize=19&descColor=ffffff&descAlignY=58&animation=twinkling" width="100%" />
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=National+Quantum+Mission+Project+Intern;IITM+Research+Park+%C2%B7+C-DOT;Quantum+Communication+Intern+%40+Samgnya+Technologies;QKD+%7C+Post-Quantum+Cryptography+%7C+Quantum+Photonics;Securing+India%27s+Quantum+Future" alt="Typing SVG" /></a>
+<img src="./assets/hero-banner.svg" width="100%" alt="Veera Prasad Naik K - National Quantum Mission Project Intern" />
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&pause=1200&color=22D3EE&center=true&vCenter=true&width=900&lines=Quantum+computers+will+break+today%27s+encryption;I+help+build+what+replaces+it;National+Quantum+Mission+Project+Intern+%40+IITM+Research+Park+%C2%B7+C-DOT;Quantum+Communication+Intern+%40+Samgnya+Technologies;QKD+%7C+Post-Quantum+Cryptography+%7C+Quantum+Photonics" alt="Typing SVG" /></a>
 
 **National Quantum Mission Project Intern @ IITM Research Park · C-DOT | Quantum Communication Intern @ Samgnya Technologies | QKD · Post-Quantum Cryptography · Quantum Photonics**
 
@@ -14,7 +14,7 @@
 <img src="https://komarev.com/ghpvc/?username=veeraprasadnaik&label=PROFILE%20VIEWS&color=9333ea&style=flat-square" />
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## ⚛️ About Me
 Quantum computers will break much of today's public-key encryption. I work on the technologies that keep communication secure in that future.
@@ -30,7 +30,7 @@ I am a **Project Intern on India's National Quantum Mission** at the **IIT Madra
 🎯 **Goal:** help build indigenous, quantum-safe communication infrastructure for India.
 📍 Tirupati, India
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🇮🇳 National Quantum Mission
 <table>
@@ -50,40 +50,21 @@ Working on quantum-secure communication, covering QKD, post-quantum cryptography
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🔐 Quantum Key Distribution (QKD)
 - **Protocols:** BB84, E91 and decoy-state multi-intensity protocols
 - **Post-processing:** sifting, QBER estimation, LDPC error correction and Toeplitz-based privacy amplification
 - **Network subsystems:** time-tagging for single-photon counting modules (SPCMs), clock alignment and synchronization across optical links
 
-```mermaid
-flowchart LR
-    A["Photon Source (Alice)"] --> B["Quantum Channel"]
-    B --> C["Single-Photon Detection (Bob)"]
-    C --> D["Time-Tagging"]
-    D --> E["Sifting"]
-    E --> F["QBER Estimation"]
-    F --> G["LDPC Error Correction"]
-    G --> H["Privacy Amplification"]
-    H --> I["Secret Key"]
-    style A fill:#0f2027,stroke:#22d3ee,color:#ffffff
-    style B fill:#0f2027,stroke:#8b5cf6,color:#ffffff
-    style C fill:#0f2027,stroke:#22d3ee,color:#ffffff
-    style D fill:#0f2027,stroke:#22d3ee,color:#ffffff
-    style E fill:#0f2027,stroke:#22d3ee,color:#ffffff
-    style F fill:#0f2027,stroke:#22d3ee,color:#ffffff
-    style G fill:#0f2027,stroke:#8b5cf6,color:#ffffff
-    style H fill:#0f2027,stroke:#8b5cf6,color:#ffffff
-    style I fill:#0e75b6,stroke:#22d3ee,color:#ffffff
-```
+<img src="./assets/qkd-pipeline.svg" width="100%" alt="Animated QKD pipeline" />
 
 <div align="center">
 <img src="./Gemini_Generated_Image_ixeivixeivixeivi.png" width="90%" />
 <br/><sub>Conceptual QKD system setup (AI-generated illustration): Alice Tx, Bob Rx, FPGA key generation and SNSPD detection</sub>
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🛡️ Post-Quantum Cryptography (PQC)
 - **Standardized schemes:** ML-KEM (Kyber) for key encapsulation and ML-DSA (Dilithium) for digital signatures
@@ -102,14 +83,14 @@ flowchart LR
     style S fill:#0e75b6,stroke:#22d3ee,color:#ffffff
 ```
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🔬 Quantum Photonics
 - **Single-photon detection:** SPCMs and SNSPDs for photon counting
 - **Timing:** low-jitter time-tagging and clock alignment across optical links
 - **Quantum networks:** photonic links as the physical layer for secure key distribution
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🧱 Hardware Implementation Work
 ### Physical Design: Cadence Innovus
@@ -128,7 +109,7 @@ flowchart LR
 </tr>
 </table>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 🛠️ Technical Stack
 <div align="center"><img src="https://skillicons.dev/icons?i=python,cpp,c,linux,git,github,vscode&theme=dark" /></div>
@@ -153,7 +134,7 @@ flowchart LR
 ![Vivado](https://img.shields.io/badge/Xilinx_Vivado-E34F26?style=for-the-badge&logo=xilinx&logoColor=white)
 ![Innovus](https://img.shields.io/badge/Cadence_Innovus-D29922?style=for-the-badge)
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0f2027,50:22d3ee,100:8b5cf6&height=3" width="100%" />
+<img src="./assets/divider.svg" width="100%" />
 
 ## 📊 GitHub Stats
 <div align="center">
